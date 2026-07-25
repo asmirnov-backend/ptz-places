@@ -30,20 +30,20 @@
 
 Адреса, часы и цены сверены по Яндекс Картам и сайтам заведений в июле 2026.
 
-| Место | Адрес | Яндекс Карты |
-| --- | --- | --- |
-| Мистер Ми | ул. Красноармейская, 33 | [org/153237554789](https://yandex.ru/maps/org/mister_mi/153237554789/) |
-| Ресторан-Пивоварня | пл. Гагарина, 1 | [org/1161843174](https://yandex.ru/maps/org/restoran_pivovarnya/1161843174/) |
-| Ягель | ул. Антикайнена, 25 | [org/1034712811](https://yandex.ru/maps/org/yagel/1034712811/) |
-| Сыр & Вино | просп. Ленина, 16 | [org/61894787735](https://yandex.ru/maps/org/syr_vino/61894787735/) |
-| Дежавю | просп. Ленина, 20 | [org/1099099206](https://yandex.ru/maps/org/dezhavyu/1099099206/) |
-| Фрегат | просп. Карла Маркса, 1А | [org/1688057673](https://yandex.ru/maps/org/fregat/1688057673/) |
-| Лотос Plaza | Лесной просп., 47А | [org/1381002248](https://yandex.ru/maps/org/lotos_plaza/1381002248/) |
-| Сигма | Лесной просп., 47 | [org/1555051799](https://yandex.ru/maps/org/sigma/1555051799/) |
-| Парк аттракционов | Онежская набережная | [org/87859499125](https://yandex.ru/maps/org/park_attraktsionov/87859499125/) |
-| Онежская набережная | центр | [geo/8023235](https://yandex.ru/maps/18/petrozavodsk/geo/onezhskaya_naberezhnaya/8023235/) |
-| СПА Анны Ливан | просп. Ленина, 32 | [org/213642233908](https://yandex.ru/maps/org/anna_livan/213642233908/) |
-| Национальный музей Карелии | площадь Ленина, 1 | [org/1156771687](https://yandex.ru/maps/org/natsionalny_muzey_respubliki_kareliya/1156771687/) |
+| Место | Адрес | Яндекс Карты | Меню |
+| --- | --- | --- | --- |
+| Мистер Ми | ул. Красноармейская, 33 | [org/153237554789](https://yandex.ru/maps/org/mister_mi/153237554789/) | [на Картах](https://yandex.ru/maps/org/mister_mi/153237554789/menu/) — своего сайта с меню нет |
+| Ресторан-Пивоварня | пл. Гагарина, 1 | [org/1161843174](https://yandex.ru/maps/org/restoran_pivovarnya/1161843174/) | [restoranpivovarnya.ru/menu](https://restoranpivovarnya.ru/menu) (есть и [PDF, 28 МБ](https://restoranpivovarnya.ru/f/menyu_paulaner_petrozavodsk.pdf)) |
+| Ягель | ул. Антикайнена, 25 | [org/1034712811](https://yandex.ru/maps/org/yagel/1034712811/) | [PDF, лето 2026, 9 МБ](https://yagel-ptz.ru/wp-content/uploads/2026/04/%D0%BC%D0%B5%D0%BD%D1%8E-%D0%AF%D0%93-%D0%B8-%D0%95%D0%9B%D0%AC-%D1%81%D0%B5%D0%B7%D0%BE%D0%BD-%D0%BB%D0%B5%D1%82%D0%BE-26.pdf) |
+| Сыр & Вино | просп. Ленина, 16 | [org/61894787735](https://yandex.ru/maps/org/syr_vino/61894787735/) | [syrivino.ru/menyu](https://syrivino.ru/menyu/) |
+| Дежавю | просп. Ленина, 20 | [org/1099099206](https://yandex.ru/maps/org/dezhavyu/1099099206/) | [меню на Ленина](https://dejavu-ptz.com/page71649881.html) |
+| Фрегат | просп. Карла Маркса, 1А | [org/1688057673](https://yandex.ru/maps/org/fregat/1688057673/) | [fregatfamily.ru/menyu](https://fregatfamily.ru/menyu) |
+| Лотос Plaza | Лесной просп., 47А | [org/1381002248](https://yandex.ru/maps/org/lotos_plaza/1381002248/) | — |
+| Сигма | Лесной просп., 47 | [org/1555051799](https://yandex.ru/maps/org/sigma/1555051799/) | — |
+| Парк аттракционов | Онежская набережная | [org/87859499125](https://yandex.ru/maps/org/park_attraktsionov/87859499125/) | — |
+| Онежская набережная | центр | [geo/8023235](https://yandex.ru/maps/18/petrozavodsk/geo/onezhskaya_naberezhnaya/8023235/) | — |
+| СПА Анны Ливан | просп. Ленина, 32 | [org/213642233908](https://yandex.ru/maps/org/anna_livan/213642233908/) | [прайс программ](http://livanspa.ru/services) |
+| Национальный музей Карелии | площадь Ленина, 1 | [org/1156771687](https://yandex.ru/maps/org/natsionalny_muzey_respubliki_kareliya/1156771687/) | — |
 
 Уточнения, найденные при сверке:
 
